@@ -1,0 +1,10 @@
+AddonId: PlayniteLibraryManager_B2F84A61-93D7-4C15-AE21-6D73F08C912A
+Packages:
+  - Version: 0.1.0
+    RequiredApiVersion: 6.20.0
+    ReleaseDate: 2026-12-27
+    PackageUrl: https://github.com/yashsri52008-1010/PlayniteLibraryManager/releases/download/v0.1.0/PlayniteLibraryManager_B2F84A61-93D7-4C15-AE21-6D73F08C912A_0_1_0.pext
+    Changelog:
+      - Initial public release.
+      - Added web game management.
+      - Added extractor management and automatic archive extraction.
