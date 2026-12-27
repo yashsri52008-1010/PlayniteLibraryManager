@@ -63,7 +63,7 @@ namespace PlayniteLibraryManager
             yield return new MainMenuItem
             {
                 Description = "Add Web Game",
-                MenuSection = "@Playnite Library Manager|Game Management",
+                MenuSection = "@Manage It|Game Management",
                 Action = (menuArgs) =>
                 {
                     var window = new AddWebGameWindow();
@@ -92,7 +92,7 @@ namespace PlayniteLibraryManager
             yield return new MainMenuItem
             {
                 Description = "Extractor Manager",
-                MenuSection = "@Playnite Library Manager|Extraction Management",
+                MenuSection = "@Manage It|Extraction Management",
                 Action = (menuArgs) =>
                 {
                     var window = new ExtractorManagerWindow();
@@ -115,7 +115,7 @@ namespace PlayniteLibraryManager
                 yield return new GameMenuItem
                 {
                     Description = "Manage Web Game",
-                    MenuSection = "Playnite Library Manager",
+                    MenuSection = "Manage It",
                     Action = (menuArgs) =>
                     {
                         Game selectedGame =
@@ -142,7 +142,7 @@ namespace PlayniteLibraryManager
                     ? "☑ Auto Extract"
                     : "☐ Auto Extract",
 
-                MenuSection = "Playnite Library Manager",
+                MenuSection = "Manage It",
 
                 Action = (menuArgs) =>
                 {
